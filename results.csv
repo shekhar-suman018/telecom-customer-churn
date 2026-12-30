@@ -1,0 +1,5 @@
+model,features,cv_auc,test_auc,precision,recall,tp,fp,fn,tn
+Logistic regression,Full,0.843818,0.846015,0.518156,0.794433,371,345,96,949
+Random forest,Full,0.843394,0.842637,0.557166,0.740899,346,275,121,1019
+Logistic regression,Reduced,0.839700,0.839949,0.510840,0.807281,377,361,90,933
+Random forest,Reduced,0.837705,0.833170,0.547421,0.704497,329,272,138,1022
